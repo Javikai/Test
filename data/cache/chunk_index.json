@@ -1,0 +1,332 @@
+{
+  "updated_at": "2026-06-15T06:13:13.010850",
+  "chunks": [
+    {
+      "id": "CTR-76037_chunk_0",
+      "document_id": "CTR-76037",
+      "content": "SERVICE AGREEMENT\n\nThis Agreement is entered into as of 2023-03-28\n\nBETWEEN:\nTechStart Inc and SecureNet Industries\n\nWHEREAS, the parties wish to establish terms and conditions for their business relationship;\n\nNOW, THEREFORE, in consideration of the mutual covenants contained herein, the parties agree as follows:\n\nPayment Terms:\nPayment shall be due within thirty (30) days of invoice receipt. Late payments may incur interest charges.",
+      "metadata": {
+        "type": "contract",
+        "contract_type": "Consulting Agreement",
+        "parties": [
+          "TechStart Inc",
+          "SecureNet Industries"
+        ],
+        "jurisdiction": "Singapore"
+      },
+      "embedding": null,
+      "created_at": "2026-06-15T06:13:13.005917"
+    },
+    {
+      "id": "CTR-76037_chunk_1",
+      "document_id": "CTR-76037",
+      "content": "receipt. Late payments may incur interest charges.\n\nConfidentiality:\nEach party agrees to maintain in confidence all Confidential Information disclosed by the other party.\n\nIntellectual Property Rights:\nAll intellectual property developed under this Agreement shall remain the property of the creating party.\n\nTermination:\nEither party may terminate this Agreement upon thirty (30) days written notice to the other party.",
+      "metadata": {
+        "type": "contract",
+        "contract_type": "Consulting Agreement",
+        "parties": [
+          "TechStart Inc",
+          "SecureNet Industries"
+        ],
+        "jurisdiction": "Singapore"
+      },
+      "embedding": null,
+      "created_at": "2026-06-15T06:13:13.005917"
+    },
+    {
+      "id": "CTR-76037_chunk_2",
+      "document_id": "CTR-76037",
+      "content": "hirty (30) days written notice to the other party.\n\nIN WITNESS WHEREOF, the parties have executed this Agreement as of the date first written above.\n\nJurisdiction: New York\nContract ID: CTR-30946",
+      "metadata": {
+        "type": "contract",
+        "contract_type": "Consulting Agreement",
+        "parties": [
+          "TechStart Inc",
+          "SecureNet Industries"
+        ],
+        "jurisdiction": "Singapore"
+      },
+      "embedding": null,
+      "created_at": "2026-06-15T06:13:13.005917"
+    },
+    {
+      "id": "CTR-99796_chunk_0",
+      "document_id": "CTR-99796",
+      "content": "SERVICE AGREEMENT\n\nThis Agreement is entered into as of 2020-10-07\n\nBETWEEN:\nDigital Ventures and SecureNet Industries\n\nWHEREAS, the parties wish to establish terms and conditions for their business relationship;\n\nNOW, THEREFORE, in consideration of the mutual covenants contained herein, the parties agree as follows:\n\nPayment Terms:\nPayment shall be due within thirty (30) days of invoice receipt. Late payments may incur interest charges.",
+      "metadata": {
+        "type": "contract",
+        "contract_type": "Consulting Agreement",
+        "parties": [
+          "Digital Ventures",
+          "SecureNet Industries"
+        ],
+        "jurisdiction": "New York"
+      },
+      "embedding": null,
+      "created_at": "2026-06-15T06:13:13.006578"
+    },
+    {
+      "id": "CTR-99796_chunk_1",
+      "document_id": "CTR-99796",
+      "content": "receipt. Late payments may incur interest charges.\n\nConfidentiality:\nEach party agrees to maintain in confidence all Confidential Information disclosed by the other party.\n\nIntellectual Property Rights:\nAll intellectual property developed under this Agreement shall remain the property of the creating party.\n\nTermination:\nEither party may terminate this Agreement upon thirty (30) days written notice to the other party.",
+      "metadata": {
+        "type": "contract",
+        "contract_type": "Consulting Agreement",
+        "parties": [
+          "Digital Ventures",
+          "SecureNet Industries"
+        ],
+        "jurisdiction": "New York"
+      },
+      "embedding": null,
+      "created_at": "2026-06-15T06:13:13.006578"
+    },
+    {
+      "id": "CTR-99796_chunk_2",
+      "document_id": "CTR-99796",
+      "content": "hirty (30) days written notice to the other party.\n\nIN WITNESS WHEREOF, the parties have executed this Agreement as of the date first written above.\n\nJurisdiction: Texas\nContract ID: CTR-12816",
+      "metadata": {
+        "type": "contract",
+        "contract_type": "Consulting Agreement",
+        "parties": [
+          "Digital Ventures",
+          "SecureNet Industries"
+        ],
+        "jurisdiction": "New York"
+      },
+      "embedding": null,
+      "created_at": "2026-06-15T06:13:13.006578"
+    },
+    {
+      "id": "CTR-50563_chunk_0",
+      "document_id": "CTR-50563",
+      "content": "SERVICE AGREEMENT\n\nThis Agreement is entered into as of 2021-02-09\n\nBETWEEN:\nGlobal Solutions LLC and TechStart Inc\n\nWHEREAS, the parties wish to establish terms and conditions for their business relationship;\n\nNOW, THEREFORE, in consideration of the mutual covenants contained herein, the parties agree as follows:\n\nConfidentiality:\nEach party agrees to maintain in confidence all Confidential Information disclosed by the other party.",
+      "metadata": {
+        "type": "contract",
+        "contract_type": "Non-Disclosure Agreement",
+        "parties": [
+          "Global Solutions LLC",
+          "TechStart Inc"
+        ],
+        "jurisdiction": "Singapore"
+      },
+      "embedding": null,
+      "created_at": "2026-06-15T06:13:13.007089"
+    },
+    {
+      "id": "CTR-50563_chunk_1",
+      "document_id": "CTR-50563",
+      "content": "idential Information disclosed by the other party.\n\nTermination:\nEither party may terminate this Agreement upon thirty (30) days written notice to the other party.\n\nGoverning Law:\nThis Agreement shall be governed by the laws of the specified jurisdiction.\n\nLimitation of Liability:\nNeither party shall be liable for indirect, incidental, or consequential damages arising from this Agreement.\n\nIN WITNESS WHEREOF, the parties have executed this Agreement as of the date first written above.",
+      "metadata": {
+        "type": "contract",
+        "contract_type": "Non-Disclosure Agreement",
+        "parties": [
+          "Global Solutions LLC",
+          "TechStart Inc"
+        ],
+        "jurisdiction": "Singapore"
+      },
+      "embedding": null,
+      "created_at": "2026-06-15T06:13:13.007089"
+    },
+    {
+      "id": "CTR-50563_chunk_2",
+      "document_id": "CTR-50563",
+      "content": "this Agreement as of the date first written above.\n\nJurisdiction: New York\nContract ID: CTR-25595",
+      "metadata": {
+        "type": "contract",
+        "contract_type": "Non-Disclosure Agreement",
+        "parties": [
+          "Global Solutions LLC",
+          "TechStart Inc"
+        ],
+        "jurisdiction": "Singapore"
+      },
+      "embedding": null,
+      "created_at": "2026-06-15T06:13:13.007089"
+    },
+    {
+      "id": "CTR-89356_chunk_0",
+      "document_id": "CTR-89356",
+      "content": "SERVICE AGREEMENT\n\nThis Agreement is entered into as of 2022-06-12\n\nBETWEEN:\nInnovation Partners and DataDrive Technologies\n\nWHEREAS, the parties wish to establish terms and conditions for their business relationship;\n\nNOW, THEREFORE, in consideration of the mutual covenants contained herein, the parties agree as follows:\n\nConfidentiality:\nEach party agrees to maintain in confidence all Confidential Information disclosed by the other party.",
+      "metadata": {
+        "type": "contract",
+        "contract_type": "Employment Contract",
+        "parties": [
+          "Innovation Partners",
+          "DataDrive Technologies"
+        ],
+        "jurisdiction": "California"
+      },
+      "embedding": null,
+      "created_at": "2026-06-15T06:13:13.007730"
+    },
+    {
+      "id": "CTR-89356_chunk_1",
+      "document_id": "CTR-89356",
+      "content": "idential Information disclosed by the other party.\n\nIntellectual Property Rights:\nAll intellectual property developed under this Agreement shall remain the property of the creating party.\n\nTermination:\nEither party may terminate this Agreement upon thirty (30) days written notice to the other party.\n\nGoverning Law:\nThis Agreement shall be governed by the laws of the specified jurisdiction.\n\nIN WITNESS WHEREOF, the parties have executed this Agreement as of the date first written above.",
+      "metadata": {
+        "type": "contract",
+        "contract_type": "Employment Contract",
+        "parties": [
+          "Innovation Partners",
+          "DataDrive Technologies"
+        ],
+        "jurisdiction": "California"
+      },
+      "embedding": null,
+      "created_at": "2026-06-15T06:13:13.007730"
+    },
+    {
+      "id": "CTR-89356_chunk_2",
+      "document_id": "CTR-89356",
+      "content": "this Agreement as of the date first written above.\n\nJurisdiction: Texas\nContract ID: CTR-99483",
+      "metadata": {
+        "type": "contract",
+        "contract_type": "Employment Contract",
+        "parties": [
+          "Innovation Partners",
+          "DataDrive Technologies"
+        ],
+        "jurisdiction": "California"
+      },
+      "embedding": null,
+      "created_at": "2026-06-15T06:13:13.007730"
+    },
+    {
+      "id": "CTR-26132_chunk_0",
+      "document_id": "CTR-26132",
+      "content": "SERVICE AGREEMENT\n\nThis Agreement is entered into as of 2021-05-19\n\nBETWEEN:\nCloudFirst Systems and Digital Ventures\n\nWHEREAS, the parties wish to establish terms and conditions for their business relationship;\n\nNOW, THEREFORE, in consideration of the mutual covenants contained herein, the parties agree as follows:\n\nPayment Terms:\nPayment shall be due within thirty (30) days of invoice receipt. Late payments may incur interest charges.",
+      "metadata": {
+        "type": "contract",
+        "contract_type": "Service Agreement",
+        "parties": [
+          "CloudFirst Systems",
+          "Digital Ventures"
+        ],
+        "jurisdiction": "Delaware"
+      },
+      "embedding": null,
+      "created_at": "2026-06-15T06:13:13.008554"
+    },
+    {
+      "id": "CTR-26132_chunk_1",
+      "document_id": "CTR-26132",
+      "content": "receipt. Late payments may incur interest charges.\n\nTermination:\nEither party may terminate this Agreement upon thirty (30) days written notice to the other party.\n\nLimitation of Liability:\nNeither party shall be liable for indirect, incidental, or consequential damages arising from this Agreement.\n\nGoverning Law:\nThis Agreement shall be governed by the laws of the specified jurisdiction.",
+      "metadata": {
+        "type": "contract",
+        "contract_type": "Service Agreement",
+        "parties": [
+          "CloudFirst Systems",
+          "Digital Ventures"
+        ],
+        "jurisdiction": "Delaware"
+      },
+      "embedding": null,
+      "created_at": "2026-06-15T06:13:13.008554"
+    },
+    {
+      "id": "CTR-26132_chunk_2",
+      "document_id": "CTR-26132",
+      "content": "overned by the laws of the specified jurisdiction.\n\nConfidentiality:\nEach party agrees to maintain in confidence all Confidential Information disclosed by the other party.\n\nIN WITNESS WHEREOF, the parties have executed this Agreement as of the date first written above.\n\nJurisdiction: California\nContract ID: CTR-45194",
+      "metadata": {
+        "type": "contract",
+        "contract_type": "Service Agreement",
+        "parties": [
+          "CloudFirst Systems",
+          "Digital Ventures"
+        ],
+        "jurisdiction": "Delaware"
+      },
+      "embedding": null,
+      "created_at": "2026-06-15T06:13:13.008554"
+    },
+    {
+      "id": "PREC-4339_chunk_0",
+      "document_id": "PREC-4339",
+      "content": "Case: Davis v. CloudFirst Systems\nCourt: California Court of Appeals\nSummary: Classification of independent contractor vs employee status.\nHoldings: Employer owns work product created within scope of employment., Non-compete agreements must be reasonable in scope and duration.",
+      "metadata": {
+        "type": "precedent",
+        "case_name": "Davis v. CloudFirst Systems",
+        "court": "California Court of Appeals",
+        "tags": [
+          "licensing",
+          "intellectual-property",
+          "non-compete"
+        ]
+      },
+      "embedding": null,
+      "created_at": "2026-06-15T06:13:13.009341"
+    },
+    {
+      "id": "PREC-6371_chunk_0",
+      "document_id": "PREC-6371",
+      "content": "Case: Brown v. Innovation Partners\nCourt: Fifth Circuit Court of Appeals\nSummary: Enforcement of non-compete agreement provisions.\nHoldings: Limitation of liability clauses are enforceable if conspicuous., Contract terms must be clear and unambiguous to be enforceable.",
+      "metadata": {
+        "type": "precedent",
+        "case_name": "Brown v. Innovation Partners",
+        "court": "Fifth Circuit Court of Appeals",
+        "tags": [
+          "employment-law",
+          "contract-law",
+          "intellectual-property"
+        ]
+      },
+      "embedding": null,
+      "created_at": "2026-06-15T06:13:13.010031"
+    },
+    {
+      "id": "PREC-8138_chunk_0",
+      "document_id": "PREC-8138",
+      "content": "Case: Johnson v. Global Industries\nCourt: Southern District of New York\nSummary: Enforcement of non-compete agreement provisions.\nHoldings: Employer owns work product created within scope of employment., Contract terms must be clear and unambiguous to be enforceable.",
+      "metadata": {
+        "type": "precedent",
+        "case_name": "Johnson v. Global Industries",
+        "court": "Southern District of New York",
+        "tags": [
+          "employment-law",
+          "confidentiality",
+          "contract-law"
+        ]
+      },
+      "embedding": null,
+      "created_at": "2026-06-15T06:13:13.010748"
+    }
+  ],
+  "document_mapping": {
+    "CTR-76037": [
+      "CTR-76037_chunk_0",
+      "CTR-76037_chunk_1",
+      "CTR-76037_chunk_2"
+    ],
+    "CTR-99796": [
+      "CTR-99796_chunk_0",
+      "CTR-99796_chunk_1",
+      "CTR-99796_chunk_2"
+    ],
+    "CTR-50563": [
+      "CTR-50563_chunk_0",
+      "CTR-50563_chunk_1",
+      "CTR-50563_chunk_2"
+    ],
+    "CTR-89356": [
+      "CTR-89356_chunk_0",
+      "CTR-89356_chunk_1",
+      "CTR-89356_chunk_2"
+    ],
+    "CTR-26132": [
+      "CTR-26132_chunk_0",
+      "CTR-26132_chunk_1",
+      "CTR-26132_chunk_2"
+    ],
+    "PREC-4339": [
+      "PREC-4339_chunk_0"
+    ],
+    "PREC-6371": [
+      "PREC-6371_chunk_0"
+    ],
+    "PREC-8138": [
+      "PREC-8138_chunk_0"
+    ]
+  }
+}

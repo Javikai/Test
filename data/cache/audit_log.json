@@ -1,0 +1,31 @@
+{
+  "updated_at": "2026-06-15T06:13:13.027522",
+  "entries": [
+    {
+      "id": "AUDIT-00000001",
+      "timestamp": "2026-06-15T06:13:13.025054",
+      "action": "query",
+      "actor": "demo_user",
+      "target_type": "search",
+      "target_id": "query_0",
+      "details": {
+        "query": "What are the payment terms?",
+        "results_count": 3
+      },
+      "ip_address": null
+    },
+    {
+      "id": "AUDIT-00000002",
+      "timestamp": "2026-06-15T06:13:13.027501",
+      "action": "answer_generated",
+      "actor": "demo_user",
+      "target_type": "answer",
+      "target_id": "ans_20260615061313",
+      "details": {
+        "query": "What are the payment terms?",
+        "confidence": 0.0
+      },
+      "ip_address": null
+    }
+  ]
+}

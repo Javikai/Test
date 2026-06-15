@@ -1,0 +1,42 @@
+{
+  "updated_at": "2026-06-15T06:13:13.028937",
+  "queries": [
+    {
+      "id": "EVAL-Q0001",
+      "query": "What are typical payment terms in service agreements?",
+      "expected_answer": "Payment terms typically specify net 30 days from invoice receipt.",
+      "relevant_documents": [
+        "contract_001",
+        "contract_005"
+      ],
+      "category": "contract",
+      "difficulty": "easy",
+      "created_at": "2026-06-15T06:13:13.028671"
+    },
+    {
+      "id": "EVAL-Q0002",
+      "query": "What liability limitations are common in contracts?",
+      "expected_answer": "Contracts often limit liability for indirect and consequential damages.",
+      "relevant_documents": [
+        "contract_002",
+        "contract_003",
+        "precedent_001"
+      ],
+      "category": "liability",
+      "difficulty": "medium",
+      "created_at": "2026-06-15T06:13:13.028813"
+    },
+    {
+      "id": "EVAL-Q0003",
+      "query": "How do courts interpret ambiguous contract terms?",
+      "expected_answer": "Courts typically construe ambiguous terms against the drafter (contra proferentem).",
+      "relevant_documents": [
+        "precedent_001",
+        "precedent_003"
+      ],
+      "category": "legal_precedent",
+      "difficulty": "hard",
+      "created_at": "2026-06-15T06:13:13.028931"
+    }
+  ]
+}

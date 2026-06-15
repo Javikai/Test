@@ -1,0 +1,497 @@
+{
+  "contracts": [
+    {
+      "id": "CTR-98015",
+      "title": "Purchase Order - Global Solutions LLC and SecureNet Industries",
+      "contract_type": "Purchase Order",
+      "parties": [
+        "Global Solutions LLC",
+        "SecureNet Industries"
+      ],
+      "effective_date": "2022-04-17",
+      "expiration_date": "2023-04-15",
+      "content": "SERVICE AGREEMENT\n\nThis Agreement is entered into as of 2022-04-17\n\nBETWEEN:\nGlobal Solutions LLC and SecureNet Industries\n\nWHEREAS, the parties wish to establish terms and conditions for their business relationship;\n\nNOW, THEREFORE, in consideration of the mutual covenants contained herein, the parties agree as follows:\n\nPayment Terms:\nPayment shall be due within thirty (30) days of invoice receipt. Late payments may incur interest charges.\n\nTermination:\nEither party may terminate this Agreement upon thirty (30) days written notice to the other party.\n\nLimitation of Liability:\nNeither party shall be liable for indirect, incidental, or consequential damages arising from this Agreement.\n\nGoverning Law:\nThis Agreement shall be governed by the laws of the specified jurisdiction.\n\nIN WITNESS WHEREOF, the parties have executed this Agreement as of the date first written above.\n\nJurisdiction: California\nContract ID: CTR-13920\n",
+      "clauses": [
+        {
+          "title": "Payment Terms",
+          "text": "Payment shall be due within thirty (30) days of invoice receipt. Late payments may incur interest charges.",
+          "id": "CLS-677"
+        },
+        {
+          "title": "Termination",
+          "text": "Either party may terminate this Agreement upon thirty (30) days written notice to the other party.",
+          "id": "CLS-395"
+        },
+        {
+          "title": "Limitation of Liability",
+          "text": "Neither party shall be liable for indirect, incidental, or consequential damages arising from this Agreement.",
+          "id": "CLS-424"
+        },
+        {
+          "title": "Governing Law",
+          "text": "This Agreement shall be governed by the laws of the specified jurisdiction.",
+          "id": "CLS-357"
+        }
+      ],
+      "jurisdiction": "Texas",
+      "created_at": "2026-06-15T06:13:00.805780"
+    },
+    {
+      "id": "CTR-52884",
+      "title": "Non-Disclosure Agreement - TechStart Inc and DataDrive Technologies",
+      "contract_type": "Non-Disclosure Agreement",
+      "parties": [
+        "TechStart Inc",
+        "DataDrive Technologies"
+      ],
+      "effective_date": "2022-01-25",
+      "expiration_date": "2027-05-06",
+      "content": "SERVICE AGREEMENT\n\nThis Agreement is entered into as of 2022-01-25\n\nBETWEEN:\nTechStart Inc and DataDrive Technologies\n\nWHEREAS, the parties wish to establish terms and conditions for their business relationship;\n\nNOW, THEREFORE, in consideration of the mutual covenants contained herein, the parties agree as follows:\n\nConfidentiality:\nEach party agrees to maintain in confidence all Confidential Information disclosed by the other party.\n\nTermination:\nEither party may terminate this Agreement upon thirty (30) days written notice to the other party.\n\nGoverning Law:\nThis Agreement shall be governed by the laws of the specified jurisdiction.\n\nLimitation of Liability:\nNeither party shall be liable for indirect, incidental, or consequential damages arising from this Agreement.\n\nIN WITNESS WHEREOF, the parties have executed this Agreement as of the date first written above.\n\nJurisdiction: California\nContract ID: CTR-75918\n",
+      "clauses": [
+        {
+          "title": "Confidentiality",
+          "text": "Each party agrees to maintain in confidence all Confidential Information disclosed by the other party.",
+          "id": "CLS-165"
+        },
+        {
+          "title": "Termination",
+          "text": "Either party may terminate this Agreement upon thirty (30) days written notice to the other party.",
+          "id": "CLS-104"
+        },
+        {
+          "title": "Governing Law",
+          "text": "This Agreement shall be governed by the laws of the specified jurisdiction.",
+          "id": "CLS-374"
+        },
+        {
+          "title": "Limitation of Liability",
+          "text": "Neither party shall be liable for indirect, incidental, or consequential damages arising from this Agreement.",
+          "id": "CLS-929"
+        }
+      ],
+      "jurisdiction": "European Union",
+      "created_at": "2026-06-15T06:13:00.807283"
+    },
+    {
+      "id": "CTR-98266",
+      "title": "License Agreement - TechStart Inc and Global Solutions LLC",
+      "contract_type": "License Agreement",
+      "parties": [
+        "TechStart Inc",
+        "Global Solutions LLC"
+      ],
+      "effective_date": "2021-09-09",
+      "expiration_date": "2023-02-23",
+      "content": "SERVICE AGREEMENT\n\nThis Agreement is entered into as of 2021-09-09\n\nBETWEEN:\nTechStart Inc and Global Solutions LLC\n\nWHEREAS, the parties wish to establish terms and conditions for their business relationship;\n\nNOW, THEREFORE, in consideration of the mutual covenants contained herein, the parties agree as follows:\n\nIntellectual Property Rights:\nAll intellectual property developed under this Agreement shall remain the property of the creating party.\n\nPayment Terms:\nPayment shall be due within thirty (30) days of invoice receipt. Late payments may incur interest charges.\n\nTermination:\nEither party may terminate this Agreement upon thirty (30) days written notice to the other party.\n\nLimitation of Liability:\nNeither party shall be liable for indirect, incidental, or consequential damages arising from this Agreement.\n\nGoverning Law:\nThis Agreement shall be governed by the laws of the specified jurisdiction.\n\nIN WITNESS WHEREOF, the parties have executed this Agreement as of the date first written above.\n\nJurisdiction: Delaware\nContract ID: CTR-84751\n",
+      "clauses": [
+        {
+          "title": "Intellectual Property Rights",
+          "text": "All intellectual property developed under this Agreement shall remain the property of the creating party.",
+          "id": "CLS-634"
+        },
+        {
+          "title": "Payment Terms",
+          "text": "Payment shall be due within thirty (30) days of invoice receipt. Late payments may incur interest charges.",
+          "id": "CLS-204"
+        },
+        {
+          "title": "Termination",
+          "text": "Either party may terminate this Agreement upon thirty (30) days written notice to the other party.",
+          "id": "CLS-386"
+        },
+        {
+          "title": "Limitation of Liability",
+          "text": "Neither party shall be liable for indirect, incidental, or consequential damages arising from this Agreement.",
+          "id": "CLS-264"
+        },
+        {
+          "title": "Governing Law",
+          "text": "This Agreement shall be governed by the laws of the specified jurisdiction.",
+          "id": "CLS-554"
+        }
+      ],
+      "jurisdiction": "United Kingdom",
+      "created_at": "2026-06-15T06:13:00.807683"
+    },
+    {
+      "id": "CTR-47429",
+      "title": "Consulting Agreement - DataDrive Technologies and Digital Ventures",
+      "contract_type": "Consulting Agreement",
+      "parties": [
+        "DataDrive Technologies",
+        "Digital Ventures"
+      ],
+      "effective_date": "2024-11-28",
+      "expiration_date": "2026-08-12",
+      "content": "SERVICE AGREEMENT\n\nThis Agreement is entered into as of 2024-11-28\n\nBETWEEN:\nDataDrive Technologies and Digital Ventures\n\nWHEREAS, the parties wish to establish terms and conditions for their business relationship;\n\nNOW, THEREFORE, in consideration of the mutual covenants contained herein, the parties agree as follows:\n\nPayment Terms:\nPayment shall be due within thirty (30) days of invoice receipt. Late payments may incur interest charges.\n\nConfidentiality:\nEach party agrees to maintain in confidence all Confidential Information disclosed by the other party.\n\nIntellectual Property Rights:\nAll intellectual property developed under this Agreement shall remain the property of the creating party.\n\nTermination:\nEither party may terminate this Agreement upon thirty (30) days written notice to the other party.\n\nIN WITNESS WHEREOF, the parties have executed this Agreement as of the date first written above.\n\nJurisdiction: California\nContract ID: CTR-35512\n",
+      "clauses": [
+        {
+          "title": "Payment Terms",
+          "text": "Payment shall be due within thirty (30) days of invoice receipt. Late payments may incur interest charges.",
+          "id": "CLS-157"
+        },
+        {
+          "title": "Confidentiality",
+          "text": "Each party agrees to maintain in confidence all Confidential Information disclosed by the other party.",
+          "id": "CLS-289"
+        },
+        {
+          "title": "Intellectual Property Rights",
+          "text": "All intellectual property developed under this Agreement shall remain the property of the creating party.",
+          "id": "CLS-527"
+        },
+        {
+          "title": "Termination",
+          "text": "Either party may terminate this Agreement upon thirty (30) days written notice to the other party.",
+          "id": "CLS-108"
+        }
+      ],
+      "jurisdiction": "European Union",
+      "created_at": "2026-06-15T06:13:00.823018"
+    },
+    {
+      "id": "CTR-61104",
+      "title": "Lease Agreement - Innovation Partners and Digital Ventures",
+      "contract_type": "Lease Agreement",
+      "parties": [
+        "Innovation Partners",
+        "Digital Ventures"
+      ],
+      "effective_date": "2024-03-28",
+      "expiration_date": "2025-02-19",
+      "content": "SERVICE AGREEMENT\n\nThis Agreement is entered into as of 2024-03-28\n\nBETWEEN:\nInnovation Partners and Digital Ventures\n\nWHEREAS, the parties wish to establish terms and conditions for their business relationship;\n\nNOW, THEREFORE, in consideration of the mutual covenants contained herein, the parties agree as follows:\n\nPayment Terms:\nPayment shall be due within thirty (30) days of invoice receipt. Late payments may incur interest charges.\n\nTermination:\nEither party may terminate this Agreement upon thirty (30) days written notice to the other party.\n\nLimitation of Liability:\nNeither party shall be liable for indirect, incidental, or consequential damages arising from this Agreement.\n\nGoverning Law:\nThis Agreement shall be governed by the laws of the specified jurisdiction.\n\nIN WITNESS WHEREOF, the parties have executed this Agreement as of the date first written above.\n\nJurisdiction: Delaware\nContract ID: CTR-72151\n",
+      "clauses": [
+        {
+          "title": "Payment Terms",
+          "text": "Payment shall be due within thirty (30) days of invoice receipt. Late payments may incur interest charges.",
+          "id": "CLS-279"
+        },
+        {
+          "title": "Termination",
+          "text": "Either party may terminate this Agreement upon thirty (30) days written notice to the other party.",
+          "id": "CLS-330"
+        },
+        {
+          "title": "Limitation of Liability",
+          "text": "Neither party shall be liable for indirect, incidental, or consequential damages arising from this Agreement.",
+          "id": "CLS-386"
+        },
+        {
+          "title": "Governing Law",
+          "text": "This Agreement shall be governed by the laws of the specified jurisdiction.",
+          "id": "CLS-393"
+        }
+      ],
+      "jurisdiction": "Delaware",
+      "created_at": "2026-06-15T06:13:00.823795"
+    },
+    {
+      "id": "CTR-76037",
+      "title": "Consulting Agreement - TechStart Inc and SecureNet Industries",
+      "contract_type": "Consulting Agreement",
+      "parties": [
+        "TechStart Inc",
+        "SecureNet Industries"
+      ],
+      "effective_date": "2023-03-28",
+      "expiration_date": "2028-09-12",
+      "content": "SERVICE AGREEMENT\n\nThis Agreement is entered into as of 2023-03-28\n\nBETWEEN:\nTechStart Inc and SecureNet Industries\n\nWHEREAS, the parties wish to establish terms and conditions for their business relationship;\n\nNOW, THEREFORE, in consideration of the mutual covenants contained herein, the parties agree as follows:\n\nPayment Terms:\nPayment shall be due within thirty (30) days of invoice receipt. Late payments may incur interest charges.\n\nConfidentiality:\nEach party agrees to maintain in confidence all Confidential Information disclosed by the other party.\n\nIntellectual Property Rights:\nAll intellectual property developed under this Agreement shall remain the property of the creating party.\n\nTermination:\nEither party may terminate this Agreement upon thirty (30) days written notice to the other party.\n\nIN WITNESS WHEREOF, the parties have executed this Agreement as of the date first written above.\n\nJurisdiction: New York\nContract ID: CTR-30946\n",
+      "clauses": [
+        {
+          "title": "Payment Terms",
+          "text": "Payment shall be due within thirty (30) days of invoice receipt. Late payments may incur interest charges.",
+          "id": "CLS-636"
+        },
+        {
+          "title": "Confidentiality",
+          "text": "Each party agrees to maintain in confidence all Confidential Information disclosed by the other party.",
+          "id": "CLS-770"
+        },
+        {
+          "title": "Intellectual Property Rights",
+          "text": "All intellectual property developed under this Agreement shall remain the property of the creating party.",
+          "id": "CLS-234"
+        },
+        {
+          "title": "Termination",
+          "text": "Either party may terminate this Agreement upon thirty (30) days written notice to the other party.",
+          "id": "CLS-961"
+        }
+      ],
+      "jurisdiction": "Singapore",
+      "created_at": "2026-06-15T06:13:12.985925"
+    },
+    {
+      "id": "CTR-99796",
+      "title": "Consulting Agreement - Digital Ventures and SecureNet Industries",
+      "contract_type": "Consulting Agreement",
+      "parties": [
+        "Digital Ventures",
+        "SecureNet Industries"
+      ],
+      "effective_date": "2020-10-07",
+      "expiration_date": "2024-12-12",
+      "content": "SERVICE AGREEMENT\n\nThis Agreement is entered into as of 2020-10-07\n\nBETWEEN:\nDigital Ventures and SecureNet Industries\n\nWHEREAS, the parties wish to establish terms and conditions for their business relationship;\n\nNOW, THEREFORE, in consideration of the mutual covenants contained herein, the parties agree as follows:\n\nPayment Terms:\nPayment shall be due within thirty (30) days of invoice receipt. Late payments may incur interest charges.\n\nConfidentiality:\nEach party agrees to maintain in confidence all Confidential Information disclosed by the other party.\n\nIntellectual Property Rights:\nAll intellectual property developed under this Agreement shall remain the property of the creating party.\n\nTermination:\nEither party may terminate this Agreement upon thirty (30) days written notice to the other party.\n\nIN WITNESS WHEREOF, the parties have executed this Agreement as of the date first written above.\n\nJurisdiction: Texas\nContract ID: CTR-12816\n",
+      "clauses": [
+        {
+          "title": "Payment Terms",
+          "text": "Payment shall be due within thirty (30) days of invoice receipt. Late payments may incur interest charges.",
+          "id": "CLS-555"
+        },
+        {
+          "title": "Confidentiality",
+          "text": "Each party agrees to maintain in confidence all Confidential Information disclosed by the other party.",
+          "id": "CLS-301"
+        },
+        {
+          "title": "Intellectual Property Rights",
+          "text": "All intellectual property developed under this Agreement shall remain the property of the creating party.",
+          "id": "CLS-395"
+        },
+        {
+          "title": "Termination",
+          "text": "Either party may terminate this Agreement upon thirty (30) days written notice to the other party.",
+          "id": "CLS-154"
+        }
+      ],
+      "jurisdiction": "New York",
+      "created_at": "2026-06-15T06:13:12.986692"
+    },
+    {
+      "id": "CTR-50563",
+      "title": "Non-Disclosure Agreement - Global Solutions LLC and TechStart Inc",
+      "contract_type": "Non-Disclosure Agreement",
+      "parties": [
+        "Global Solutions LLC",
+        "TechStart Inc"
+      ],
+      "effective_date": "2021-02-09",
+      "expiration_date": "2022-09-24",
+      "content": "SERVICE AGREEMENT\n\nThis Agreement is entered into as of 2021-02-09\n\nBETWEEN:\nGlobal Solutions LLC and TechStart Inc\n\nWHEREAS, the parties wish to establish terms and conditions for their business relationship;\n\nNOW, THEREFORE, in consideration of the mutual covenants contained herein, the parties agree as follows:\n\nConfidentiality:\nEach party agrees to maintain in confidence all Confidential Information disclosed by the other party.\n\nTermination:\nEither party may terminate this Agreement upon thirty (30) days written notice to the other party.\n\nGoverning Law:\nThis Agreement shall be governed by the laws of the specified jurisdiction.\n\nLimitation of Liability:\nNeither party shall be liable for indirect, incidental, or consequential damages arising from this Agreement.\n\nIN WITNESS WHEREOF, the parties have executed this Agreement as of the date first written above.\n\nJurisdiction: New York\nContract ID: CTR-25595\n",
+      "clauses": [
+        {
+          "title": "Confidentiality",
+          "text": "Each party agrees to maintain in confidence all Confidential Information disclosed by the other party.",
+          "id": "CLS-887"
+        },
+        {
+          "title": "Termination",
+          "text": "Either party may terminate this Agreement upon thirty (30) days written notice to the other party.",
+          "id": "CLS-495"
+        },
+        {
+          "title": "Governing Law",
+          "text": "This Agreement shall be governed by the laws of the specified jurisdiction.",
+          "id": "CLS-938"
+        },
+        {
+          "title": "Limitation of Liability",
+          "text": "Neither party shall be liable for indirect, incidental, or consequential damages arising from this Agreement.",
+          "id": "CLS-129"
+        }
+      ],
+      "jurisdiction": "Singapore",
+      "created_at": "2026-06-15T06:13:12.987589"
+    },
+    {
+      "id": "CTR-89356",
+      "title": "Employment Contract - Innovation Partners and DataDrive Technologies",
+      "contract_type": "Employment Contract",
+      "parties": [
+        "Innovation Partners",
+        "DataDrive Technologies"
+      ],
+      "effective_date": "2022-06-12",
+      "expiration_date": "2023-01-08",
+      "content": "SERVICE AGREEMENT\n\nThis Agreement is entered into as of 2022-06-12\n\nBETWEEN:\nInnovation Partners and DataDrive Technologies\n\nWHEREAS, the parties wish to establish terms and conditions for their business relationship;\n\nNOW, THEREFORE, in consideration of the mutual covenants contained herein, the parties agree as follows:\n\nConfidentiality:\nEach party agrees to maintain in confidence all Confidential Information disclosed by the other party.\n\nIntellectual Property Rights:\nAll intellectual property developed under this Agreement shall remain the property of the creating party.\n\nTermination:\nEither party may terminate this Agreement upon thirty (30) days written notice to the other party.\n\nGoverning Law:\nThis Agreement shall be governed by the laws of the specified jurisdiction.\n\nIN WITNESS WHEREOF, the parties have executed this Agreement as of the date first written above.\n\nJurisdiction: Texas\nContract ID: CTR-99483\n",
+      "clauses": [
+        {
+          "title": "Confidentiality",
+          "text": "Each party agrees to maintain in confidence all Confidential Information disclosed by the other party.",
+          "id": "CLS-351"
+        },
+        {
+          "title": "Intellectual Property Rights",
+          "text": "All intellectual property developed under this Agreement shall remain the property of the creating party.",
+          "id": "CLS-869"
+        },
+        {
+          "title": "Termination",
+          "text": "Either party may terminate this Agreement upon thirty (30) days written notice to the other party.",
+          "id": "CLS-229"
+        },
+        {
+          "title": "Governing Law",
+          "text": "This Agreement shall be governed by the laws of the specified jurisdiction.",
+          "id": "CLS-268"
+        }
+      ],
+      "jurisdiction": "California",
+      "created_at": "2026-06-15T06:13:12.989987"
+    },
+    {
+      "id": "CTR-26132",
+      "title": "Service Agreement - CloudFirst Systems and Digital Ventures",
+      "contract_type": "Service Agreement",
+      "parties": [
+        "CloudFirst Systems",
+        "Digital Ventures"
+      ],
+      "effective_date": "2021-05-19",
+      "expiration_date": "2024-10-25",
+      "content": "SERVICE AGREEMENT\n\nThis Agreement is entered into as of 2021-05-19\n\nBETWEEN:\nCloudFirst Systems and Digital Ventures\n\nWHEREAS, the parties wish to establish terms and conditions for their business relationship;\n\nNOW, THEREFORE, in consideration of the mutual covenants contained herein, the parties agree as follows:\n\nPayment Terms:\nPayment shall be due within thirty (30) days of invoice receipt. Late payments may incur interest charges.\n\nTermination:\nEither party may terminate this Agreement upon thirty (30) days written notice to the other party.\n\nLimitation of Liability:\nNeither party shall be liable for indirect, incidental, or consequential damages arising from this Agreement.\n\nGoverning Law:\nThis Agreement shall be governed by the laws of the specified jurisdiction.\n\nConfidentiality:\nEach party agrees to maintain in confidence all Confidential Information disclosed by the other party.\n\nIN WITNESS WHEREOF, the parties have executed this Agreement as of the date first written above.\n\nJurisdiction: California\nContract ID: CTR-45194\n",
+      "clauses": [
+        {
+          "title": "Payment Terms",
+          "text": "Payment shall be due within thirty (30) days of invoice receipt. Late payments may incur interest charges.",
+          "id": "CLS-229"
+        },
+        {
+          "title": "Termination",
+          "text": "Either party may terminate this Agreement upon thirty (30) days written notice to the other party.",
+          "id": "CLS-290"
+        },
+        {
+          "title": "Limitation of Liability",
+          "text": "Neither party shall be liable for indirect, incidental, or consequential damages arising from this Agreement.",
+          "id": "CLS-358"
+        },
+        {
+          "title": "Governing Law",
+          "text": "This Agreement shall be governed by the laws of the specified jurisdiction.",
+          "id": "CLS-715"
+        },
+        {
+          "title": "Confidentiality",
+          "text": "Each party agrees to maintain in confidence all Confidential Information disclosed by the other party.",
+          "id": "CLS-401"
+        }
+      ],
+      "jurisdiction": "Delaware",
+      "created_at": "2026-06-15T06:13:12.991108"
+    }
+  ],
+  "precedents": [
+    {
+      "id": "PREC-6617",
+      "case_name": "Davis v. CloudFirst Systems",
+      "court": "California Court of Appeals",
+      "decision_date": "2018-12-28",
+      "summary": "Dispute over intellectual property rights in employment context.",
+      "key_holdings": [
+        "Employer owns work product created within scope of employment.",
+        "Contract terms must be clear and unambiguous to be enforceable."
+      ],
+      "citations": [
+        "675 F.1d 251",
+        "322 F.3d 552"
+      ],
+      "relevance_tags": [
+        "contract-law",
+        "liability",
+        "employment-law"
+      ]
+    },
+    {
+      "id": "PREC-3761",
+      "case_name": "Davis v. CloudFirst Systems",
+      "court": "Southern District of New York",
+      "decision_date": "2023-08-07",
+      "summary": "Classification of independent contractor vs employee status.",
+      "key_holdings": [
+        "Limitation of liability clauses are enforceable if conspicuous.",
+        "Employer owns work product created within scope of employment."
+      ],
+      "citations": [
+        "951 F.1d 464",
+        "983 F.2d 697"
+      ],
+      "relevance_tags": [
+        "employment-law",
+        "non-compete",
+        "contract-law"
+      ]
+    },
+    {
+      "id": "PREC-8134",
+      "case_name": "Johnson v. Global Industries",
+      "court": "High Court of Justice (UK)",
+      "decision_date": "2023-10-28",
+      "summary": "Dispute over intellectual property rights in employment context.",
+      "key_holdings": [
+        "Trade secret protection requires reasonable security measures.",
+        "Contract terms must be clear and unambiguous to be enforceable."
+      ],
+      "citations": [
+        "194 F.3d 729",
+        "553 F.2d 273"
+      ],
+      "relevance_tags": [
+        "intellectual-property",
+        "employment-law",
+        "contract-law"
+      ]
+    },
+    {
+      "id": "PREC-4339",
+      "case_name": "Davis v. CloudFirst Systems",
+      "court": "California Court of Appeals",
+      "decision_date": "2021-08-02",
+      "summary": "Classification of independent contractor vs employee status.",
+      "key_holdings": [
+        "Employer owns work product created within scope of employment.",
+        "Non-compete agreements must be reasonable in scope and duration."
+      ],
+      "citations": [
+        "580 F.2d 548",
+        "749 F.2d 660"
+      ],
+      "relevance_tags": [
+        "licensing",
+        "intellectual-property",
+        "non-compete"
+      ]
+    },
+    {
+      "id": "PREC-6371",
+      "case_name": "Brown v. Innovation Partners",
+      "court": "Fifth Circuit Court of Appeals",
+      "decision_date": "2022-07-29",
+      "summary": "Enforcement of non-compete agreement provisions.",
+      "key_holdings": [
+        "Limitation of liability clauses are enforceable if conspicuous.",
+        "Contract terms must be clear and unambiguous to be enforceable."
+      ],
+      "citations": [
+        "653 F.2d 759",
+        "142 F.3d 381"
+      ],
+      "relevance_tags": [
+        "employment-law",
+        "contract-law",
+        "intellectual-property"
+      ]
+    },
+    {
+      "id": "PREC-8138",
+      "case_name": "Johnson v. Global Industries",
+      "court": "Southern District of New York",
+      "decision_date": "2018-12-28",
+      "summary": "Enforcement of non-compete agreement provisions.",
+      "key_holdings": [
+        "Employer owns work product created within scope of employment.",
+        "Contract terms must be clear and unambiguous to be enforceable."
+      ],
+      "citations": [
+        "952 F.2d 133",
+        "788 F.2d 833"
+      ],
+      "relevance_tags": [
+        "employment-law",
+        "confidentiality",
+        "contract-law"
+      ]
+    }
+  ],
+  "statistics": {}
+}
