@@ -1,0 +1,19 @@
+{
+  "updated_at": "2026-06-15T06:13:13.027325",
+  "chains": [
+    {
+      "id": "CHAIN-20260615061313",
+      "query": "What are the payment terms?",
+      "answer_id": "ans_20260615061313",
+      "evidence_items": [
+        "EVD-PREC-6371-20260615061313",
+        "EVD-CTR-76037-20260615061313",
+        "EVD-CTR-99796-20260615061313"
+      ],
+      "chain_hash": "04bb0113c5d35c92b42e336cd9812018a4e3418f5736c7f68387b534195711dd",
+      "created_at": "2026-06-15T06:13:13.027140",
+      "integrity_verified": true,
+      "notes": ""
+    }
+  ]
+}

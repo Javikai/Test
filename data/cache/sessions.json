@@ -1,0 +1,44 @@
+{
+  "updated_at": "2026-06-15T06:13:13.028226",
+  "sessions": [
+    {
+      "id": "SESSION-20260615061313027764",
+      "user_id": "demo_user",
+      "topic": "general",
+      "messages": [
+        {
+          "id": "MSG-20260615061313027783",
+          "role": "user",
+          "content": "What are the payment terms?",
+          "timestamp": "2026-06-15T06:13:13.027779",
+          "metadata": {
+            "is_initial": true
+          }
+        },
+        {
+          "id": "MSG-20260615061313028000",
+          "role": "user",
+          "content": "Are there late payment penalties?",
+          "timestamp": "2026-06-15T06:13:13.028012",
+          "metadata": {}
+        },
+        {
+          "id": "MSG-20260615061313028185",
+          "role": "assistant",
+          "content": "The contract involves parties: Start Inc. Relevant dates include: 2023-03-28, 2020-10-07, 2021-05-19. The contract contains payment terms. Based on the retrieved documents, payment obligations are specified.",
+          "timestamp": "2026-06-15T06:13:13.028196",
+          "metadata": {
+            "has_citations": true
+          }
+        }
+      ],
+      "started_at": "2026-06-15T06:13:13.027779",
+      "last_activity": "2026-06-15T06:13:13.028196",
+      "status": "active",
+      "tags": [
+        "contract"
+      ],
+      "summary": ""
+    }
+  ]
+}

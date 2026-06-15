@@ -1,0 +1,50 @@
+{
+  "updated_at": "2026-06-15T06:13:13.027152",
+  "evidence": [
+    {
+      "id": "EVD-PREC-6371-20260615061313",
+      "evidence_type": "document",
+      "source_id": "PREC-6371",
+      "content": "Case: Brown v. Innovation Partners\nCourt: Fifth Circuit Court of Appeals\nSummary: Enforcement of non-compete agreement provisions.\nHoldings: Limitation of liability clauses are enforceable if conspicuous., Contract terms must be clear and unambiguous to be enforceable.",
+      "hash": "2499f24ef63d2270e5d50f8240d309cd78b2606ab7f2216156ef17b89f942f84",
+      "created_at": "2026-06-15T06:13:13.025250",
+      "created_by": "demo_user",
+      "metadata": {
+        "source_type": "precedent"
+      },
+      "verification_status": "verified",
+      "verified_at": "2026-06-15T06:13:13.025481",
+      "verified_by": "demo_user"
+    },
+    {
+      "id": "EVD-CTR-76037-20260615061313",
+      "evidence_type": "document",
+      "source_id": "CTR-76037",
+      "content": "SERVICE AGREEMENT\n\nThis Agreement is entered into as of 2023-03-28\n\nBETWEEN:\nTechStart Inc and SecureNet Industries\n\nWHEREAS, the parties wish to establish terms and conditions for their business relationship;\n\nNOW, THEREFORE, in consideration of the mutual covenants contained herein, the parties agree as follows:\n\nPayment Terms:\nPayment shall be due within thirty (30) days of invoice receipt. Late payments may incur interest charges.",
+      "hash": "632c43cac3958a94a95da681e73d48ff289cafdfa2b0c7220d9dc0c657b1765b",
+      "created_at": "2026-06-15T06:13:13.025715",
+      "created_by": "demo_user",
+      "metadata": {
+        "source_type": "contract"
+      },
+      "verification_status": "verified",
+      "verified_at": "2026-06-15T06:13:13.026129",
+      "verified_by": "demo_user"
+    },
+    {
+      "id": "EVD-CTR-99796-20260615061313",
+      "evidence_type": "document",
+      "source_id": "CTR-99796",
+      "content": "SERVICE AGREEMENT\n\nThis Agreement is entered into as of 2020-10-07\n\nBETWEEN:\nDigital Ventures and SecureNet Industries\n\nWHEREAS, the parties wish to establish terms and conditions for their business relationship;\n\nNOW, THEREFORE, in consideration of the mutual covenants contained herein, the parties agree as follows:\n\nPayment Terms:\nPayment shall be due within thirty (30) days of invoice receipt. Late payments may incur interest charges.",
+      "hash": "792bf869d807c31109fcea8ef1437a4394c01f8dcf2aeea50e5b0122115d8363",
+      "created_at": "2026-06-15T06:13:13.026561",
+      "created_by": "demo_user",
+      "metadata": {
+        "source_type": "contract"
+      },
+      "verification_status": "verified",
+      "verified_at": "2026-06-15T06:13:13.026818",
+      "verified_by": "demo_user"
+    }
+  ]
+}
